@@ -1,0 +1,10 @@
+{
+  "name": "@gnc-application/GNC_Application-e2e",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "implicitDependencies": [
+      "@gnc-application/GNC_Application"
+    ]
+  }
+}
